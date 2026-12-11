@@ -15,8 +15,8 @@
 Download from this page: [Releases](https://github.com/MCFurina/NicoleToolbox/releases/)
 
 ## Please install these runtimes
-.NET Desktop Runtime 11.0.0 [Download](https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/11.0.0/windowsdesktop-runtime-11.0.0-win-x64.exe)  
-Windows APP Runtime 2.6.5 [Download](https://aka.ms/windowsappsdk/2.6/2.6.5/windowsappruntimeinstall-x64.exe)  
+.NET Desktop Runtime 11.0.1 [Download](https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/11.0.1/windowsdesktop-runtime-11.0.1-win-x64.exe)  
+Windows APP Runtime 2.7.2 [Download](https://aka.ms/windowsappsdk/2.7/2.7.2/windowsappruntimeinstall-x64.exe)  
 
 ## Support these language
 ![en-US](https://img.shields.io/badge/English-en--US-informational)

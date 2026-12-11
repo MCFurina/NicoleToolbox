@@ -24,24 +24,16 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="CommunityToolkit.WinUI.Controls.Primitives" Version="8.2.251219" />
-		<PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.28000.2957" />
-		<PackageReference Include="Microsoft.WindowsAppSDK" Version="2.7.0" />
-		<PackageReference Include="System.Diagnostics.PerformanceCounter" Version="11.0.0" />
-		<PackageReference Include="System.Management" Version="11.0.0" />
+		<PackageReference Include="CommunityToolkit.WinUI.Controls.Primitives" Version="8.3.261208" />
+		<PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.28000.3231" />
+		<PackageReference Include="Microsoft.WindowsAppSDK" Version="2.7.2" />
+		<PackageReference Include="System.Diagnostics.PerformanceCounter" Version="11.0.1" />
+		<PackageReference Include="System.Management" Version="11.0.1" />
 	</ItemGroup>
 
 	<ItemGroup>
 	  <Content Update="Assets\NicoleToolbox.ico">
 	    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
 	  </Content>
-	</ItemGroup>
-
-	<ItemGroup>
-		<Content Remove="ThirdPartyTools\**\*" />
-		<None Include="ThirdPartyTools\**\*">
-			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
-		</None>
 	</ItemGroup>
 </Project>
