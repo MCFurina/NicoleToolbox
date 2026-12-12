@@ -55,7 +55,6 @@ namespace NicoleToolbox.WidgetWindow
                 Output2.Text = null;
                 Output3.Text = null;
                 Output4.Text = null;
-                Output5.Text = null;
                 OutputCard.Visibility = Visibility.Collapsed;
                 TeachCard.Visibility = Visibility.Visible;
                 return;
@@ -84,7 +83,6 @@ namespace NicoleToolbox.WidgetWindow
             Output2.Text = "https://v4.gh-proxy.org/" + inputlink;
             Output3.Text = "https://v6.gh-proxy.org/" + inputlink;
             Output4.Text = "https://cdn.gh-proxy.org/" + inputlink;
-            Output5.Text = "https://axisnow.gh-proxy.org/" + inputlink;
         }
 
         private async void CopyButton1_Click(object sender, RoutedEventArgs e)
@@ -168,27 +166,6 @@ namespace NicoleToolbox.WidgetWindow
         private void OpenButton4_Click(object sender, RoutedEventArgs e)
         {
             string outputlink = Output4.Text;
-            System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(outputlink) { UseShellExecute = true });
-        }
-
-        private async void CopyButton5_Click(object sender, RoutedEventArgs e)
-        {
-            var resourceLoader = new ResourceLoader();
-            string outputlink = Output5.Text;
-            DataPackage dataPackage = new DataPackage();
-            dataPackage.SetText(outputlink);
-            Clipboard.SetContent(dataPackage);
-            var originalText = CopyButton5.Content.ToString();
-            CopyButton5.Content = resourceLoader.GetString("GitHubProxyWindow_CopyButton_Click");
-            CopyButton5.IsEnabled = false;
-            await Task.Delay(2000);
-            CopyButton5.Content = originalText;
-            CopyButton5.IsEnabled = true;
-        }
-
-        private void OpenButton5_Click(object sender, RoutedEventArgs e)
-        {
-            string outputlink = Output5.Text;
             System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(outputlink) { UseShellExecute = true });
         }
 
